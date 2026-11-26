@@ -1,0 +1,14 @@
+{
+  "name": "cube-seven",
+  "version": "1.0.0",
+  "description": "Cube Seven - real-time two-player number cube duel with CPU practice mode",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "build:single": "node scripts/build-single.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "socket.io": "^4.7.5" },
+  "devDependencies": { "socket.io-client": "^4.8.3" }
+}
